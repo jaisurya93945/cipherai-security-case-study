@@ -2,10 +2,6 @@
 
 **A security case study by Badathala Jaisurya, Founder, CipherAI**
 
-> **Suggested repo name:** `cipherai-security-case-study`
-> **Suggested file name:** `READMe.md` (repo root, so GitHub renders it as the landing page)
-> **Suggested title everywhere (LinkedIn, resume link, GitHub):** *"Architecture Decisions Behind a Production AI Platform: A CipherAI Security Case Study"*
-
 ---
 
 ## TL;DR
@@ -147,4 +143,4 @@ Small files (resumes under 700KB) fall back to base64 storage directly inside a 
 
 Badathala Jaisurya is the founder of CipherAI, a live SaaS platform for AI and cybersecurity education, registered in both the UK and India. He holds the Certified Ethical Hacker (CEH) credential from EC-Council and has completed DeepLearning.AI's *Red Teaming LLM Applications*. He is currently focused on AI security engineering — building tools for prompt injection defense and LLM agent red-teaming — and is open to remote AI Security Engineer opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/badathala-jaisurya-7b985a224/) · [GitHub](https://github.com/jaisurya93945) · [cipherai.in](https://cipherai.in)
+[LinkedIn](https://www.linkedin.com/in/badathala-jaisurya) · [GitHub](https://github.com/jaisurya93945) · [cipherai.in](https://cipherai.in)
